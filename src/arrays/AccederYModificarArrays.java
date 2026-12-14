@@ -16,7 +16,7 @@ public class AccederYModificarArrays {
         System.out.println("Tercer elemento (índice 2): " + puntuaciones[2]);
 
         // Truco muy útil: acceder siempre al último elemento sin saber el tamaño
-        int ultimaPosicion = puntuaciones.length - 1;
+        int ultimaPosicion = puntuaciones.length-1;
         System.out.println("Último elemento (índice " + ultimaPosicion + "): " + puntuaciones[ultimaPosicion]);
 
         
@@ -28,6 +28,7 @@ public class AccederYModificarArrays {
         System.out.println("\nDespués de las modificaciones:");
         System.out.println("Índice 0 ahora vale: " + puntuaciones[0]);
         System.out.println("Índice 1 ahora vale: " + puntuaciones[1]);
+        System.out.println(puntuaciones);
 
         //MODIFICAR PIDIENDO POSICIÓN Y VALOR POR TECLADO
         System.out.print("\nElige una posición a modificar (de 0 a " + ultimaPosicion + "): ");
